@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-size: 16px;
+        }
+
+        body {
+            background: linear-gradient(135deg, blue, red);
+            background-repeat: no-repeat;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+
+        }
+
+        form {
+            width: 300px;
+            margin: 0 auto;
+            display: flex;
+            gap: 20px;
+            flex-direction: column;
+            background-color: rgba(0, 0, 0, 0.2);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px black;
+
+
+        }
+
+        form input,
+        select {
+            height: 30px;
+            border-radius: 5px;
+        }
+
+        .tanlash {
+            display: flex;
+            height: 30px;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .btn {
+            height: 38px;
+            border-radius: 10px;
+            background: linear-gradient(10deg, green, yellow);
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+              background: linear-gradient(10deg,yellow, green);
+              color: beige;
+
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amaliy ish</title>
+</head>
+
+<body>
+    <!-- 
+    Ro'yxatdan o'tish
+Fish
+Qaysi maktab da o'qish
+nechunchi sinf
+Frontend sohasida qaysilarni bilasiz
+bog'lanish uchun nomer
+jo'natish 
+-->
+    <form action="#">
+        <h1>Registratsiya oynasi</h1>
+        <label for="Fish">Full name</label>
+        <input type="text" name="Fish" id="Fish" required>
+        <label for="maktab">Qaysi maktabda o'qiysiz?</label >
+        <select name="maktab" id="maktab" required>
+            <option value="maktab">1-maktab</option>
+            <option value="maktab">2-maktab</option>
+            <option value="maktab">3-maktab</option>
+            <option value="maktab">4-maktab</option>
+            <option value="maktab">5-maktab</option>
+
+        </select>
+        <label for="sinf">Qaysi sinfda o'qiysiz?</label>
+        <select name="sinf" id="sinf" required>
+            <option value="sinf">1-Sinf</option>
+            <option value="sinf">2-Sinf</option>
+            <option value="sinf">3-Sinf</option>
+            <option value="sinf">4-Sinf</option>
+            <option value="sinf">5-Sinf</option>
+            <option value="sinf">6-Sinf</option>
+            <option value="sinf">7-Sinf</option>
+            <option value="sinf">8-Sinf</option>
+            <option value="sinf">9-Sinf</option>
+            <option value="sinf">10-Sinf</option>
+            <option value="sinf">11-Sinf</option>
+        </select>
+        <label for="frontend">Frontnend dasturlash sohasida qaysi tillarni bilasiz</label>
+            
+        <div class="tanlash">
+            
+            
+            <label for="HTML">Html</label>
+            <input type="checkbox" name="HTML" id="HTML" >
+            <label for="CSS">CSS</label>
+            <input type="checkbox" name="CSS" id="CSS">
+            <label for="JavaScript">JavaScript</label>
+            <input type="checkbox" name="JavaScript" id="JavaScript">
+        </div>
+        <label for="Telefon">Telefon raqamingiz</label>
+        <input type="tel" name="Telefon" id="Telefon" placeholder="+998887775544" required>
+
+        <button class="btn">Jo'natish</button>
+    </form>
+</body>
+
+</html>
